@@ -9,6 +9,8 @@ This is a TypeScript fork of [ftp-srv](https://github.com/QuorumDMS/ftp-srv), pu
 
 All credit for the original implementation goes to [Tyler Stewart](https://github.com/QuorumDMS/ftp-srv). See [CREDITS](CREDITS) for details.
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## Install
 
 ```bash
