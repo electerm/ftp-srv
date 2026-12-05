@@ -9,8 +9,6 @@
 
 原始实现的全部功劳归于原作者 [Tyler Stewart](https://github.com/QuorumDMS/ftp-srv)。详见 [CREDITS](CREDITS) 文件。
 
-[Electerm 文档](https://docs.electerm.org)
-
 ## 安装
 
 ```bash
